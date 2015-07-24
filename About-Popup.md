@@ -1,0 +1,1 @@
+Into “About” Popup you can get informations about the HTLiveSight Build (version number and build date), creators, testers, translators and credits.
