@@ -1,5 +1,5 @@
 * [What is HTLiveSight?](https://github.com/bigpapy/htlivesight/wiki/What-is-HTLiveSight%3F)
-* [Downloading HTLiveSight](https://github.com/bigpapy/htlivesight/wiki/Downloading-HTLiveSight)
+* [Download and Install HTLiveSight](https://github.com/bigpapy/htlivesight/wiki/Downloading-HTLiveSight)
 * [First Launch and Login Popup Options](https://github.com/bigpapy/htlivesight/wiki/First-Launch-and-Login-Popup-Options)
     * [Second TeamID](https://github.com/bigpapy/htlivesight/wiki/First-Launch-and-Login-Popup-Options#second-teamid)
     * [Re-Live Option](https://github.com/bigpapy/htlivesight/wiki/First-Launch-and-Login-Popup-Options#re-live-option)
